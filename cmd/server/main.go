@@ -59,6 +59,7 @@ func main() {
 
 	router := http.NewServeMux()
 	router.Handle("/persons", personHandler)
+	router.Handle("/persons/all", personHandler)
 	router.Handle("/health", api.HealthHandler(dbConn))
 	router.Handle("/swagger/", httpSwagger.WrapHandler)
 
