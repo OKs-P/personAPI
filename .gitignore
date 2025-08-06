@@ -1,0 +1,5 @@
+docs/
+.env
+/go.sum
+config/local.yaml
+config/*.local.*
